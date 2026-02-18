@@ -33,5 +33,8 @@ dog_4: dict[str, str] = {
 # Create list of pets
 pets: list[dict[str, str]] = [ dog_1, dog_2, dog_3, dog_4 ]
 
-
+# For loop through each pet
+for pet in pets:
+    print(f"{pet.get('owner')} owns the dog {pet.get('name')},",
+          f"which is a {pet.get('breed')}")
     
