@@ -20,7 +20,7 @@ def create_dog(name: str, owner: str, breed:str):
 # Creating dictionary of each pet
 create_dog('Lola', 'Jordan Betz', 'Mutt')
 create_dog('Mara', 'Tabi Betz', 'Great Dane')
-create_dog('Arwin', 'Karon Betz', 'German Shepherd')
+create_dog('Arywin', 'Karon Betz', 'German Shepherd')
 create_dog('Max', 'Matthew Puckett', 'Corgi')
 
 # For loop through each pet
